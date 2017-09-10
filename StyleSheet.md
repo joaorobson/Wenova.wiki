@@ -26,8 +26,64 @@ Todos os trechos de código comentados, deverão estar acompanhados por outro co
 ### Formatação
 Todos os comentários deverão inicializar com letra maiúscula e não terão pontos finais.
 
-## Copyright
-Ao contrário da folha de estilo do Google, não será necessário adicionar linhas sobre copyright nos arquivos, pois não é conveniente ao nosso contexto.
+### Ranges de variáveis
+
+<p align="justify">
+Os ranges das variáveis devem ser indicados utilizando colchetes, com os valores separados por vírgula. Caso algum dos
+limites não esteja no range, o colchete deve ser invertido.
+</p>
+
+Exemplo:
+
+```cpp
+attack_damage = 0;  // [0,42]
+```
+
+
+<p align="justify">
+No caso de indicar somente o limite inferior ou superior, basta mostrar o valor do limite e uma vírgula após ele.
+</p>
+
+Exemplo:
+
+```cpp
+attack_damage = 0;  // [0,]
+```
+## Posição
+
+Os comentários, exceto em linhas individuais, devem estar antes do bloco de código que se deseja comentar.
+
+## Arquivos
+
+Os comentários devem estar no começo do arquivo, incluindo as informções indicadas na folha de estilo do Google. O modelo para esse comentário deve ser o seguinte:
+
+```cpp
+/*******************************************************************************
+Copyright (c) 2017 Wenova - Rise of Conquerors. All rights reserved.
+
+This work is licensed under the terms of the MIT license.  
+For a copy, see <https://opensource.org/licenses/MIT>.
+
+This file makes this.
+The class "Bla" makes this.
+*******************************************************************************/
+```
+
+## Exceções
+
+### Comentário de linhas individuais ultrapassando 80 caracteres
+
+Se um comentário de linha ultrapassar 80 caracteres, ele deverá ser quebrado em duas ou mais linhas, mantendo o alinhamento.
+
+Exemplo:
+
+```cpp
+sprite[FALLING] = Sprite(path + "falling.png", 2, 10);  // This is a big line.
+                                                        // Because of that I  
+                                                        // must break it.
+
+```
+
 
 ## Estruturas de controle (condicionais e laços de repetição) e funções
 
