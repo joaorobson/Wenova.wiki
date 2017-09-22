@@ -17,14 +17,15 @@ Iremos utilizar indentação de 4 espaços, não tabs.
 
 ## Comentários
 
+Estamos utilizando a ferramenta Doxygen para gerar a documentação do código através dos comentários padronizados.
+
+[Documentação do Doxygen](http://www.stack.nl/~dimitri/doxygen/manual/docblocks.html)
+
 ### TODO's
 Não serão utilizados comentários com a expressão TODO. TODO's serão rastreados  pelas issues no GitHub.
 
 ### Trechos de código
 Todos os trechos de código comentados, deverão estar acompanhados por outro comentário como justificativa logo acima.
-
-### Formatação
-Todos os comentários deverão inicializar com letra maiúscula e não terão pontos finais.
 
 ### Ranges de variáveis
 
@@ -49,24 +50,24 @@ Exemplo:
 ```cpp
 attack_damage = 0;  // [0,]
 ```
-## Posição
+### Posição
 
 Os comentários, exceto em linhas individuais, devem estar antes do bloco de código que se deseja comentar.
 
-## Arquivos
+### Arquivos
 
 Os comentários devem estar no começo do arquivo, incluindo as informções indicadas na folha de estilo do Google. O modelo para esse comentário deve ser o seguinte:
 
 ```cpp
-/*******************************************************************************
-Copyright (c) 2017 Wenova - Rise of Conquerors. All rights reserved.
-
-This work is licensed under the terms of the MIT license.  
-For a copy, see <https://opensource.org/licenses/MIT>.
-
-This file makes this.
-The class "Bla" makes this.
-*******************************************************************************/
+/* Copyright (c) 2017 Wenova - Rise of Conquerors. All rights reserved.
+ *
+ * This work is licensed under the terms of the MIT license.  
+ * For a copy, see <https://opensource.org/licenses/MIT>.
+ */
+/**
+ * @file Bla.h
+ * The class "Bla" makes this.
+ */
 ```
 
 ## Exceções
@@ -78,9 +79,9 @@ Se um comentário de linha ultrapassar 80 caracteres, ele deverá ser quebrado e
 Exemplo:
 
 ```cpp
-sprite[FALLING] = Sprite(path + "falling.png", 2, 10);  // This is a big line.
-                                                        // Because of that I  
-                                                        // must break it.
+sprite[FALLING] = Sprite(path + "falling.png", 2, 10);  ///< This is a big line.
+                                                        ///< Because of that I  
+                                                        ///< must break it.
 
 ```
 
